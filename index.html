@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ermiyas Tsegaye - Software Engineering Student Portfolio">
+    <title>Ermiyas Tsegaye | Software Engineer</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div id="cursor-follower"></div>
+
+    <nav class="navbar">
+        <div class="logo">ET.</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><button id="theme-toggle"><i class="fas fa-moon"></i></button></li>
+        </ul>
+        <div class="hamburger">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <p class="greeting">Hello, I'm</p>
+                <h1 class="glitch-text" data-text="Ermiyas Tsegaye">Ermiyas Tsegaye</h1>
+                <h2 class="subtitle">Software Engineering Student</h2>
+                <p class="tagline">Building Scalable & Meaningful Software</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <div class="image-wrapper">
+                    <img src="assets/img/hero-portrait.jpg" alt="Ermiyas Tsegaye" class="hero-img">
+                    <div class="floating-badge badge-1">
+                        <i class="fas fa-code"></i> Developer
+                    </div>
+                    <div class="floating-badge badge-2">
+                        <i class="fas fa-laptop-code"></i> Student
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-down">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <!-- Placeholder Sections -->
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title" data-text="About Me">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text glass-card">
+                        <h3>Who I Am</h3>
+                        <p>I am a passionate <strong>Software Engineering Student</strong> at Arba Minch University with
+                            a deep love for problem-solving and building real-world applications. My journey in tech is
+                            driven by curiosity and the desire to create scalable, meaningful software that impacts
+                            lives.</p>
+                        <p>I specialize in full-stack development, blending clean, modern front-end designs with robust
+                            back-end logic. Always learning, always building.</p>
+
+                        <div class="personal-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">3+</span>
+                                <span class="stat-label">Years Coding</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">10+</span>
+                                <span class="stat-label">Projects</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title" data-text="Recent Works">Recent Works</h2>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card">
+                        <div class="project-content">
+                            <h3><i class="fas fa-code-branch"></i> HTML CSS JS Compiler</h3>
+                            <p>A real-time code editor and compiler for web technologies. Built to provide an instant
+                                preview environment for developers.</p>
+                            <div class="tech-stack">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://airme2.github.io/Airme-compiler/" target="_blank" class="btn-sm"><i
+                                        class="fas fa-external-link-alt"></i> Live Demo</a>
+                                <a href="#" class="btn-sm secondary"><i class="fab fa-github"></i> View Code</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card">
+                        <div class="project-content">
+                            <h3><i class="fas fa-music"></i> Songbook App</h3>
+                            <p>A dedicated application for the Msgana Choir, featuring a rich collection of songs with
+                                an intuitive user interface.</p>
+                            <div class="tech-stack">
+                                <span>JavaScript</span>
+                                <span>PWA</span>
+                                <span>JSON</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://airme42-coder.github.io/Msgana-choir-/" target="_blank"
+                                    class="btn-sm"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                                <a href="#" class="btn-sm secondary"><i class="fab fa-github"></i> View Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title" data-text="My Skills">My Skills</h2>
+                <div class="skills-grid">
+                    <!-- Frontend -->
+                    <div class="skill-category glass-card">
+                        <h3><i class="fas fa-paint-brush"></i> Frontend</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">JavaScript (ES6+)</span>
+                            <span class="skill-tag">React.js</span>
+                            <span class="skill-tag">Tailwind CSS</span>
+                        </div>
+                    </div>
+
+                    <!-- Backend -->
+                    <div class="skill-category glass-card">
+                        <h3><i class="fas fa-server"></i> Backend</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">PHP</span>
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">MongoDB</span>
+                        </div>
+                    </div>
+
+                    <!-- Tools -->
+                    <div class="skill-category glass-card">
+                        <h3><i class="fas fa-tools"></i> Tools</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Git & GitHub</span>
+                            <span class="skill-tag">VS Code</span>
+                            <span class="skill-tag">Figma</span>
+                            <span class="skill-tag">Postman</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title" data-text="Get In Touch">Get In Touch</h2>
+                <div class="contact-container glass-card">
+                    <div class="contact-info">
+                        <h3>Let's Talk</h3>
+                        <p>I'm open to Software Engineering opportunities and collaborations.</p>
+
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <span>Email</span>
+                                <a href="mailto:airme42@gmail.com">airme42@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <span>Phone</span>
+                                <a href="tel:0928823269">0928823269</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="fab fa-telegram"></i>
+                            <div>
+                                <span>Telegram</span>
+                                <a href="https://t.me/air4me">@air4me</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" action="contact.php" method="POST">
+                        <div class="form-group">
+                            <input type="text" name="name" required placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" required placeholder="Your Email">
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" rows="5" required placeholder="Your Message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Ermiyas Tsegaye. Built with passion.</p>
+            <div class="social-links">
+                <a href="https://airme42-coder.github.io" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://t.me/air4me" target="_blank"><i class="fab fa-telegram"></i></a>
+                <a href="mailto:airme42@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
